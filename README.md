@@ -1,0 +1,1 @@
+# Quranic-verses-that-are-similar
